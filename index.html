@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Brandon Neo — AI Platform Deployment Leader (APAC)</title>
+<meta name="description" content="Brandon Neo — AI Platform Deployment Leader (APAC). Bridging enterprise adoption of LLMs, data platforms, and real-time systems." />
+
+<!-- Open Graph / LinkedIn / Twitter -->
+<meta property="og:title" content="Brandon Neo — AI Platform Deployment Leader (APAC)" />
+<meta property="og:description" content="Turning AI capability into real-world enterprise impact at scale." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://nodnarboen.github.io" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<!-- Favicon (inline SVG, no extra file needed) -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23C15F3C%22/><text x=%2250%22 y=%2268%22 font-family=%22serif%22 font-size=%2260%22 fill=%22%23F5F1EB%22 text-anchor=%22middle%22>B</text></svg>" />
+
+https://fonts.googleapis.com
+https://fonts.gstatic.com
+raunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #F5F1EB;
+    --bg-alt: #EFEAE1;
+    --text: #1A1A1A;
+    --text-soft: #4A4A48;
+    --text-muted: #6B6B68;
+    --accent: #C15F3C;
+    --line: #D9D2C5;
+    --card: #FBF8F2;
+  }
+
+  [data-theme="dark"] {
+    --bg: #1A1816;
+    --bg-alt: #221F1C;
+    --text: #F5F1EB;
+    --text-soft: #C9C3B8;
+    --text-muted: #8A8680;
+    --accent: #E07A52;
+    --line: #2E2A26;
+    --card: #221F1C;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+
+  .container { max-width: 880px; margin: 0 auto; padding: 0 32px; }
+
+  /* NAV */
+  nav { padding: 32px 0; border-bottom: 1px solid var(--line); }
+  nav .container { display: flex; justify-content: space-between; align-items: center; }
+  nav .logo { font-family: 'Fraunces', serif; font-weight: 500; font-size: 18px; }
+  nav ul { list-style: none; display: flex; gap: 28px; align-items: center; }
+  nav a { text-decoration: none; color: var(--text-soft); font-size: 14px; transition: color 0.2s; }
+  nav a:hover { color: var(--accent); }
+
+  .theme-toggle {
+    background: none;
+    border: 1px solid var(--line);
+    border-radius: 100px;
+    padding: 6px 12px;
+    cursor: pointer;
+    color: var(--text-soft);
+    font-size: 13px;
+    font-family: inherit;
+    transition: all 0.2s;
+  }
+  .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* HERO */
+  .hero { padding: 120px 0 100px; }
+  .hero .tag {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+    margin-bottom: 32px;
+  }
+  .hero h1 em { font-style: italic; color: var(--accent); }
+  .hero .sub { font-size: 20px; color: var(--text-soft); max-width: 640px; line-height: 1.55; }
+  .hero .pills { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .pill {
+    background: var(--card);
+    border: 1px solid var(--line);
+    padding: 8px 16px;
+    border-radius: 100px;
+    font-size: 13px;
+    color: var(--text-soft);
+  }
+
+  /* SECTION */
+  section { padding: 80px 0; border-top: 1px solid var(--line); }
+  .section-label {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  section h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 38px;
+    font-weight: 400;
+    letter-spacing: -0.5px;
+    line-height: 1.15;
+    margin-bottom: 32px;
+    max-width: 720px;
+  }
+  section p { color: var(--text-soft); font-size: 17px; margin-bottom: 18px; max-width: 680px; }
+  section ul { list-style: none; margin: 20px 0; }
+  section ul li {
+    color: var(--text-soft);
+    font-size: 17px;
+    padding: 10px 0 10px 26px;
+    position: relative;
+    max-width: 680px;
+  }
+  section ul li::before { content: "—"; color: var(--accent); position: absolute; left: 0; }
+
+  /* CASE STUDIES */
+  .case {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 36px;
+    margin-bottom: 24px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  .case:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .case h3 { font-family: 'Fraunces', serif; font-weight: 500; font-size: 24px; margin-bottom: 8px; }
+  .case .meta {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .case-grid {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 12px 24px;
+    margin-top: 20px;
+  }
+  .case-grid .label { font-weight: 500; color: var(--text); font-size: 14px; padding-top: 2px; }
+  .case-grid .value { color: var(--text-soft); font-size: 16px; line-height: 1.55; }
+
+  /* FOCUS GRID */
+  .focus-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 30px; }
+  .focus-item {
+    background: var(--card);
+    border: 1px solid var(--line);
+    padding: 22px 24px;
+    border-radius: 10px;
+  }
+  .focus-item .num { font-family: 'Fraunces', serif; color: var(--accent); font-size: 14px; margin-bottom: 8px; }
+  .focus-item .title { font-weight: 500; font-size: 15px; margin-bottom: 6px; }
+  .focus-item .desc { color: var(--text-muted); font-size: 14px; line-height: 1.5; }
+
+  /* READING LIST */
+  .reading-list { margin-top: 30px; }
+  .reading-item {
+    border-bottom: 1px solid var(--line);
+    padding: 20px 0;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 20px;
+    align-items: baseline;
+  }
+  .reading-item:last-child { border-bottom: none; }
+  .reading-item .title-row { font-family: 'Fraunces', serif; font-size: 18px; color: var(--text); }
+  .reading-item .author { color: var(--text-muted); font-size: 14px; margin-top: 4px; font-family: 'Inter'; }
+  .reading-item .tag-r {
+    color: var(--accent);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  /* FOOTER */
+  footer { border-top: 1px solid var(--line); padding: 60px 0 80px; margin-top: 40px; }
+  footer h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 24px;
+    letter-spacing: -0.5px;
+  }
+  footer .links { display: flex; gap: 24px; flex-wrap: wrap; }
+  footer .links a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 15px;
+    padding: 12px 22px;
+    border: 1px solid var(--text);
+    border-radius: 100px;
+    transition: all 0.2s;
+  }
+  footer .links a:hover { background: var(--text); color: var(--bg); }
+  footer .copyright { margin-top: 60px; font-size: 13px; color: var(--text-muted); }
+
+  /* SCROLL ANIMATIONS */
+  .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease, transform 0.8s ease; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  /* RESPONSIVE */
+  @media (max-width: 720px) {
+    .hero { padding: 70px 0 60px; }
+    .hero h1 { font-size: 42px; }
+    .hero .sub { font-size: 17px; }
+    section { padding: 60px 0; }
+    section h2 { font-size: 28px; }
+    .focus-grid { grid-template-columns: 1fr; }
+    .case-grid { grid-template-columns: 1fr; gap: 4px; }
+    .case-grid .label { color: var(--accent); margin-top: 10px; }
+    nav ul { gap: 12px; }
+    nav a { font-size: 13px; }
+    .reading-item { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="container">
+    <div class="logo">Brandon Neo</div>
+    <ul>
+      <li>">Work</a></li>
+      <li>#ai</li>
+      <li>#casesCases</a></li>
+      <li>#reading</li>
+      <li><button class="theme-toggle" onclick="toggleTheme()" id="themeBtn">☾</button></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container fade-in">
+    <div class="tag">AI Platform Deployment Leader · APAC</div>
+    <h1>Turning AI capability into <em>real-world enterprise impact</em> at scale.</h1>
+    <p class="sub">
+      I lead enterprise adoption of AI systems across APAC — transforming legacy environments into real-time, data-driven, and AI-enabled platforms. Focused on deployment, integration, and trust.
+    </p>
+    <div class="pills">
+      <div class="pill">LLM & AI Deployment</div>
+      <div class="pill">Data Platforms</div>
+      <div class="pill">Observability</div>
+      <div class="pill">Enterprise SaaS</div>
+      <div class="pill">APAC Leadership</div>
+    </div>
+  </div>
+</header>
+
+<!-- WHAT I DO -->
+<section id="work">
+  <div class="container fade-in">
+    <div class="section-label">01 — What I Do</div>
+    <h2>I operate at the intersection of AI, data platforms, and enterprise transformation.</h2>
+    <p>I work with organizations to move beyond AI experimentation — and into systems that actually run the business. My focus is deployment, integration, and adoption at enterprise scale.</p>
+    <ul>
+      <li>Move from legacy systems to AI-enabled architectures</li>
+      <li>Embed AI into operational decisioning, not just dashboards</li>
+      <li>Connect observability, data, and business outcomes</li>
+      <li>Scale AI adoption safely across regulated environments</li>
+    </ul>
+  </div>
+</section>
+
+<!-- AI DEPLOYMENT -->
+<section id="ai">
+  <div class="container fade-in">
+    <div class="section-label">02 — AI Deployment Experience</div>
+    <h2>The gap today is not model capability — it's deployment, integration, and trust.</h2>
+    <p>I specialize in deploying AI into real-world enterprise systems at scale — bridging the messy reality of legacy environments, regulated industries, and operational risk.</p>
+    <ul>
+      <li>Integrating AI into observability platforms for real-time decisioning</li>
+      <li>Driving adoption of AI-powered SaaS across financial services & healthcare</li>
+      <li>Bridging data, telemetry, and business KPIs into actionable insights</li>
+      <li>Enabling transition from reactive monitoring to predictive, AI-driven operations</li>
+    </ul>
+    <p style="margin-top:24px; font-family:'Fraunces',serif; font-style:italic; font-size:20px; color:var(--text);">
+      Core strength: turning AI capability into production impact.
+    </p>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section id="cases">
+  <div class="container fade-in">
+    <div class="section-label">03 — Selected Work</div>
+    <h2>Case studies in enterprise AI deployment.</h2>
+
+    <!-- Suncorp -->
+    <div class="case" style="margin-top:32px;">
+      <div class="meta">Financial Services · ANZ</div>
+      <h3>From Managed Services to AI-Driven Business Observability</h3>
+      <div class="case-grid">
+        <div class="label">Problem</div>
+        <div class="value">A major ANZ financial services group was anchored to a legacy managed-services observability model — slow to adapt, expensive to scale, and disconnected from business outcomes.</div>
+        <div class="label">Action</div>
+        <div class="value">Led the strategic shift from managed delivery to a SaaS-based AI observability platform. Replaced legacy tooling with AI-powered anomaly detection and real-time telemetry pipelines, connecting infrastructure signals to business KPIs. Re-aligned the customer's operating model around AI-augmented decisioning.</div>
+        <div class="label">Outcome</div>
+        <div class="value">Foundation laid for predictive, AI-driven operations. Materially reduced manual analysis effort and unlocked business observability as a strategic capability — not just a monitoring function.</div>
+      </div>
+    </div>
+
+    <!-- Ramsay -->
+    <div class="case">
+      <div class="meta">Healthcare · APAC</div>
+      <h3>Scaling Platform Adoption Across Regulated Healthcare</h3>
+      <div class="case-grid">
+        <div class="label">Problem</div>
+        <div class="value">A multi-country healthcare provider needed to consolidate fragmented monitoring across regulated environments — without disrupting clinical operations.</div>
+        <div class="label">Action</div>
+        <div class="value">Designed and led a repeatable APAC deployment framework integrating AI-driven analytics, data pipelines, and platform governance. Worked across compliance, security, and platform teams to align technical rollout with patient-facing operational outcomes.</div>
+        <div class="label">Outcome</div>
+        <div class="value">Accelerated adoption across multiple countries. Established a reusable deployment blueprint for regulated APAC industries — now a reference model internally.</div>
+      </div>
+    </div>
+
+    <!-- MUFG -->
+    <div class="case">
+      <div class="meta">Banking · Japan / APAC</div>
+      <h3>Enterprise AI Adoption in a Tier-1 Bank</h3>
+      <div class="case-grid">
+        <div class="label">Problem</div>
+        <div class="value">A tier-1 Japanese bank required a path to AI-enabled operations within strict regulatory, language, and cultural constraints.</div>
+        <div class="label">Action</div>
+        <div class="value">Led executive engagement and platform strategy across the APAC footprint. Co-built the deployment approach with regional partners (incl. global SIs) to navigate compliance, data sovereignty, and change management at scale.</div>
+        <div class="label">Outcome</div>
+        <div class="value">Established trust-led AI platform adoption inside one of APAC's most complex enterprise environments — and a partner-led model now scaled across regional financial services.</div>
+      </div>
+    </div>
+
+    <!-- Partner ecosystem -->
+    <div class="case">
+      <div class="meta">Partner Ecosystem · APAC</div>
+      <h3>Scaling AI Through Strategic Partners</h3>
+      <div class="case-grid">
+        <div class="label">Problem</div>
+        <div class="value">Enterprise customers needed faster paths to AI adoption than direct delivery alone could support.</div>
+        <div class="label">Action</div>
+        <div class="value">Built a co-delivery model with global SIs (incl. Accenture), enabling joint AI + observability deployments across enterprise accounts.</div>
+        <div class="label">Outcome</div>
+        <div class="value">Expanded reach across APAC and unlocked scalable AI deployment via the partner ecosystem.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY AI -->
+<section id="whyai">
+  <div class="container fade-in">
+    <div class="section-label">04 — Why AI</div>
+    <h2>I'm focused on how AI moves from experimentation to real-world systems.</h2>
+    <p>The most interesting problem in AI today isn't at the frontier of model capability — it's in the long, complex middle: getting AI into production environments, aligning it with business outcomes, and earning trust inside regulated industries.</p>
+    <p>I'm particularly interested in safe, controllable AI systems that operate reliably at scale — and in the leaders, teams, and partners who are making that real.</p>
+  </div>
+</section>
+
+<!-- TECHNICAL FOCUS -->
+<section id="focus">
+  <div class="container fade-in">
+    <div class="section-label">05 — Technical Focus</div>
+    <h2>Where I operate.</h2>
+    <div class="focus-grid">
+      <div class="focus-item">
+        <div class="num">01</div>
+        <div class="title">AI Platforms & LLM Systems</div>
+        <div class="desc">Deployment, integration, and enterprise adoption of AI applications.</div>
+      </div>
+      <div class="focus-item">
+        <div class="num">02</div>
+        <div class="title">Data & Real-Time Pipelines</div>
+        <div class="desc">Telemetry, streaming, and observability data as the substrate for AI.</div>
+      </div>
+      <div class="focus-item">
+        <div class="num">03</div>
+        <div class="title">Cloud Infrastructure</div>
+        <div class="desc">AWS-centric architectures supporting scalable AI deployment.</div>
+      </div>
+      <div class="focus-item">
+        <div class="num">04</div>
+        <div class="title">Enterprise SaaS & APIs</div>
+        <div class="desc">API-driven integration into mission-critical enterprise systems.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- READING LIST -->
+<section id="reading">
+  <div class="container fade-in">
+    <div class="section-label">06 — Reading & Influences</div>
+    <h2>What's shaping my thinking right now.</h2>
+    <p>A working list of papers, posts, and ideas I keep returning to — across AI deployment, alignment, and enterprise systems.</p>
+
+    <div class="reading-list">
+      <div class="reading-item">
+        <div>
+          <div class="title-row">Core Views on AI Safety</div>
+          <div class="author">Anthropic</div>
+        </div>
+        <div class="tag-r">Alignment</div>
+      </div>
+      <div class="reading-item">
+        <div>
+          <div class="title-row">Constitutional AI: Harmlessness from AI Feedback</div>
+          <div class="author">Bai et al. — Anthropic</div>
+        </div>
+        <div class="tag-r">Paper</div>
+      </div>
+      <div class="reading-item">
+        <div>
+          <div class="title-row">The Compound AI Systems Shift</div>
+          <div class="author">Berkeley AI Research (BAIR)</div>
+        </div>
+        <div class="tag-r">Systems</div>
+      </div>
+      <div class="reading-item">
+        <div>
+          <div class="title-row">The Data + AI Convergence</div>
+          <div class="author">Databricks Engineering</div>
+        </div>
+        <div class="tag-r">Platforms</div>
+      </div>
+      <div class="reading-item">
+        <div>
+          <div class="title-row">Real-Time Voice & Multimodal Interfaces</div>
+          <div class="author">ElevenLabs Research</div>
+        </div>
+        <div class="tag-r">Applied AI</div>
+      </div>
+      <div class="reading-item">
+        <div>
+          <div class="title-row">Situational Awareness</div>
+          <div class="author">Leopold Aschenbrenner</div>
+        </div>
+        <div class="tag-r">Strategy</div>
+      </div>
+      <div class="reading-item">
+        <div>
+          <div class="title-row">The Bitter Lesson</div>
+          <div class="author">Rich Sutton</div>
+        </div>
+        <div class="tag-r">Foundations</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / CONTACT -->
+<footer id="contact">
+  <div class="container fade-in">
+    <h2>Let's make AI real, together.</h2>
+    <p style="color:var(--text-soft); max-width:560px; margin-bottom:32px;">
+      Open to conversations with AI-first companies building real-world systems at scale — across deployment, GTM, partnerships, and field engineering leadership.
+    </p>
+    <div class="links">
+      brandon@example.com
+      kedin.com/in/brandonneo" target="_blank">LinkedIn</a>
+      https://github.com/nodnarboen" target="_blank">GitHub</a>
+    </div>
+    <div class="copyright">© 2026 Brandon Neo · Sydney, AUS</div>
+  </div>
+</footer>
+
+<script>
+  // THEME TOGGLE
+  const root = document.documentElement;
+  const btn = document.getElementById('themeBtn');
+  const saved = localStorage.getItem('theme');
+  if (saved === 'dark') { root.setAttribute('data-theme', 'dark'); btn.textContent = '☀'; }
+  function toggleTheme() {
+    const current = root.getAttribute('data-theme');
+    if (current === 'dark') {
+      root.removeAttribute('data-theme');
+      localStorage.setItem('theme', 'light');
+      btn.textContent = '☾';
+    } else {
+      root.setAttribute('data-theme', 'dark');
+      localStorage.setItem('theme', 'dark');
+      btn.textContent = '☀';
+    }
+  }
+
+  // SCROLL FADE-IN
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
